@@ -1,0 +1,5 @@
+#rentals{
+    display: flex;
+    margin: 50px;
+    gap: 30px;
+}

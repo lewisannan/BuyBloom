@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+    font-size: 40px;
+    text-decoration: underline;
+}
+#one{
+    color: brown;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#pp1{
+  font-weight: bolder;
+}
+.paragraph{
+    font-style: italic;
+}
+#div1{
+    background-color: coral;
+    margin: 60px;
+    padding: 20px;
+    border-radius: 30px;
+    color: ghostwhite;
+}
+#div1:hover{
+    background-color: rgb(8, 187, 231);
+    color: black;
+}
+#VIP{
+    display: flex;
+    margin: 30px;
+    gap: 30px;
+}
+#VIP img{
+    border-radius: 20px;
+}
+#main{
+    display: flex;
+    gap: 20px;
+}
+.numm{
+    background-color: rgb(247, 213, 22);
+    box-shadow: 10px 10px 10px rgb(112, 109, 109);
+    text-align: center;
+}

@@ -1,0 +1,33 @@
+h1{
+   color: darkred;
+   font-size: 40px;
+   text-align: center;
+   background-color: rgb(97, 192, 97);
+   line-height: 80px;
+   text-shadow: 8px 8px 8px blue;
+}
+
+h1:hover{
+    background-color: burlywood;
+    color: hotpink;
+}
+p{
+    font-weight: bolder;
+   font-style: italic;
+}
+img{
+    width: 270px;
+    height: 200px;
+    border-radius: 20px;
+}
+a{
+    background-color: chocolate;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    color: darkorchid;
+    text-decoration: none;
+}
+a:hover{
+    background-color: cornsilk;
+}

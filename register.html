@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+ 
+    <form action="">
+           <legend>Create an account</legend><br>
+        <label for="first name">First name:</label>
+        <input type="text" placeholder="enter first name" id="first name" required>
+        <br><br>
+
+        <label for="surname">Surname:</label>
+        <input type="text" placeholder="e.g Mumo" id="surname" required>
+        <br><br>
+
+        <label for="email">email address:</label>
+        <input type="email" placeholder="abcd@gmail.com" id="email" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" placeholder="8-24 characters including numbers and symbols" id="password" required>
+        <br><br>
+
+       <label for="DOB">Date of Birth</label>
+       <input type="date" id="DOB" required>
+       <br><br>
+
+       <label for="DT">Date & Time</label>
+       <input type="datetime-local" id="DT" required>
+       <br><br>
+
+       <label for="height">Height(cm)</label>
+       <input type="number" placeholder="e.g 174cm" id="height" required>
+       <br><br>
+
+       <label for="file">Upload CV/Resume</label><br><br>
+       <input type="file" name="" id="file" required>
+       <br><br>
+
+       <label for="nationality">Select Nationality</label>
+
+    <!--drop down-->
+    <select name="" id="">
+        <option value="" disabled>--Choose one--</option>
+        <option value="">Kenyan</option>
+        <option value="">Brazilian</option>
+        <option value="">American</option>
+        <option value="">British</option>
+        <option value="">Tanzanian</option>
+    </select>
+    <br><br>
+
+    <!---radio button-->
+    <label>Choose your favorite football team:</label> <br>
+    <input type="radio" id="spurs" name="team">
+    <label for="spurs">Spurs</label> <br>
+   
+     <input type="radio" id="chelsea" name="team">
+    <label for="chelsea">Chelsea</label> <br>
+
+     <input type="radio" id="liverpool" name="team">
+    <label for="liverpool">Liverpool</label><br><br>
+
+    <!--checkbox-->
+
+    <label >Choose favorite hobbies</label><br>
+    <input type="checkbox" id="swimming">
+    <label for="swimming">Swimming</label><br>
+
+    <input type="checkbox" id="cycling">
+    <label for="cycling">Cycling</label><br>
+
+    <input type="checkbox" id="painting">
+    <label for="painting">Painting</label><br><br><br>
+
+
+    <label for="message">Tell us more about yourself.</label><br>
+    <textarea name="" id="message" cols="80" rows="20"></textarea>
+    <br><br>
+
+    <button type="submit">Submit Form</button>
+    </form>
+    
+</body>
+</html>
